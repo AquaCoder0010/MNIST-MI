@@ -1,2 +1,0 @@
-# MNIST-MI
-# MNIST-MI
